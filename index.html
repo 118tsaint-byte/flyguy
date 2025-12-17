@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Math</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background: #f5f5f5;
+      }
+      button {
+        font-size: 20px;
+        padding: 15px 30px;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+
+    <button onclick="launch()">Open Math</button>
+
+    <script>
+      function launch() {
+        let win = window.open("about:blank", "_blank");
+        win.document.write(`
+          <!DOCTYPE html>
+          <html>
+            <head>
+              <title>Math</title>
+              <style>
+                html, body {
+                  margin: 0;
+                  padding: 0;
+                  height: 100%;
+                }
+                iframe {
+                  width: 100%;
+                  height: 100%;
+                  border: none;
+                }
+              </style>
+            </head>
+            <body>
+              <iframe src="https://gn-math2-16737703.codehs.me"></iframe>
+            </body>
+          </html>
+        `);
+        win.document.close();
+      }
+    </script>
+
+  </body>
+</html>
